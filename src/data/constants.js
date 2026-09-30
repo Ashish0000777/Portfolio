@@ -14,7 +14,7 @@ export const Bio = {
     "I am a motivated and versatile individual, always eager to take on new challenges. With a passion for learning I am dedicated to delivering high-quality results. With a positive attitude and a growth mindset, I am ready to make a meaningful contribution and achieve great things.",
   github: "https://github.com/Ashish0000777",
   resume:
-    "https://drive.google.com/file/d/1sBSyzoz5ZLMKdSfHRhcjc3BLV89DQRJz/view?usp=sharing",
+    "https://drive.google.com/file/d/1mrNrVcVepKdOFao9glIrXFxCDVeN9h3b/view?usp=sharing",
   linkedin: "https://www.linkedin.com/in/ashish-khadase-912ba1238/",
   twitter: "https://x.com/Ashishkhadse_7",
   insta: "https://www.instagram.com/ashish_khadse7/",
@@ -130,7 +130,7 @@ export const experiences = [
     img: "https://media.licdn.com/dms/image/v2/D4D0BAQHCcEFZpjEl5w/company-logo_200_200/company-logo_200_200/0/1725528509850/aksharam_infotech_logo?e=2147483647&v=beta&t=oO91v-lOnXNQkqUpHQ25dRhyZBdSw59hClNZViFOLVU",
     role: "Jr. Frontend Developer",
     company: "Aksharam Infotech",
-    date: " May 2025 - Apr 2026",
+    date: " May 2025 - Present",
     desc: "Worked on SaaS-based ’Vulnerability Management Platform’ web application as a part of a six-person team, Designed and Implemented web application along with 3rd-party software integrations, Automated the reporting process by implementing a feature to generate stunning PDF reports with a user-friendly interface.",
     skills: [
       "ReactJS",
