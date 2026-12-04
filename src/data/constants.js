@@ -2,6 +2,7 @@ import enthusiaLogo from "../images/enthusia.png"
 import motherLogo from "../images/mother teresa.jpg"
 import flipkartlogo from "../images/screenshots/flipkart.jpg"
 import zomato from "../images/screenshots/zomato.png"
+import mistrymessagelogo from "../image/screenshots/zomato.png"
 
 export const Bio = {
   name: "Ashish khadse",
@@ -25,6 +26,10 @@ export const skills = [
   {
     title: "Frontend",
     skills: [
+      {
+        name: "Next.js",
+        image: "https://cdn.worldvectorlogo.com/logos/next-js.svg",
+      },
       {
         name: "React Js",
         image:
@@ -58,6 +63,14 @@ export const skills = [
         name: "Material UI",
         image:
           "data:image/png;base64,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",
+      },
+      {
+        name: "Shadcn UI",
+        image: "https://avatars.githubusercontent.com/u/139895814?s=200&v=4",
+      },
+      {
+      name: "NextAuth.js",
+      image: "https://next-auth.js.org/img/logo/logo-sm.png",
       },
     ],
   },
@@ -120,6 +133,10 @@ export const skills = [
         image:
           "data:image/png;base64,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",
       },
+      {
+        name: "Vercel",
+        image: "https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png",
+     },
     ],
   },
 ];
@@ -190,6 +207,28 @@ export const education = [
 ];
 
 export const projects = [
+  {
+  id: 10, // next number in your list
+  title: "Mistry Message",
+  date: "Oct 2026 - Dec 2026", // adjust to your actual dates
+  description:
+    "anonymous messaging platform using next js typescript mongodb mongoose next-auth full stack app router api routes ai message suggestions google gemini vercel ai sdk react hook form zod shadcn ui tailwind css dark mode responsive dashboard",
+  image: mistrymessagelogo, // import your logo/screenshot at the top of the file
+  tags: [
+    "Next Js",
+    "TypeScript",
+    "MongoDb",
+    "NextAuth",
+    "Tailwind CSS",
+    "shadcn/ui",
+    "React Hook Form",
+    "Zod",
+    "Gemini AI",
+  ],
+  category: "web app",
+  github: "https://github.com/Ashish0000777/MystryMessage-NextJS",
+  webapp: "https://mystry-message-next-js.vercel.app/",
+},
   {
     id: 9,
     title: "Flipkart",
