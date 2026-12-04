@@ -2,7 +2,7 @@ import enthusiaLogo from "../images/enthusia.png"
 import motherLogo from "../images/mother teresa.jpg"
 import flipkartlogo from "../images/screenshots/flipkart.jpg"
 import zomato from "../images/screenshots/zomato.png"
-import mistrymessagelogo from "../image/screenshots/mystrymessagelogo.png"
+import mistrymessagelogo from "../image/screenshots/mistrymessagelogo.png"
 
 export const Bio = {
   name: "Ashish khadse",
